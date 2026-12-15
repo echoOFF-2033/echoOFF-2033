@@ -1,4 +1,4 @@
-# Hey! 👋 I'm echoOFF-2033
+# Hey! 👋 I'm echoOFF
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:101014,100:5865F2&height=150&section=header&text=Student%20Developer&fontSize=35&fontColor=ffffff&animation=fadeIn" width="100%" />
